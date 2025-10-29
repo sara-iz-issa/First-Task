@@ -1,0 +1,59 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eeee;
+}
+
+.container{
+  margin: 100px 500px;
+  width: 500px;
+  border-radius: 8px;
+  background-color: #eee1ee;
+  padding: 1px 15px 150px 40px;
+  box-shadow: 5px 5px 10px #9a399a;
+}
+
+.p-todolist-css {
+  font-size: 40px;
+  font-weight: bold;
+}
+.input-write-css {
+  padding: 6px;
+  margin-right: 10px
+}
+.button-add-css{
+  padding: 6px;
+  height: 32px;
+  width: 75px;
+  color: white;
+  background-color: green;
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.new-item-css {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: 192px 192px;
+}
+
+.button-delete-css {
+  padding: 6px;
+  height: 32px;
+  width: 75px;
+  color: white;
+  background-color: rgb(173, 6, 6);
+  border: none;
+  border-radius: 2px;
+  cursor: pointer;
+  
+}
+
+.para-css {
+  cursor: pointer;
+}
+.para-css:hover{
+  color: rgb(173, 6, 6);
+  transition: color 0.5s;
+  text-decoration: underline;
+}
